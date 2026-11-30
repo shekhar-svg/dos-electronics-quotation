@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dos Electronics | Quotations</title>
+<link rel="stylesheet" href="./Style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<section id="loginPage" class="login-wrap">
+  <div class="login-card">
+    <div class="brand-mark">DE</div><p class="eyebrow">DOS ELECTRONICS</p>
+    <h1>Quotation Desk</h1><p class="muted">Sign in with your existing Office Management account.</p>
+    <form id="loginForm">
+      <label>Email address</label><input id="email" type="email" required autocomplete="username">
+      <label>Password</label><input id="password" type="password" required autocomplete="current-password">
+      <button class="primary full" type="submit">Sign in</button><p id="loginMessage" class="message"></p>
+    </form>
+  </div>
+</section>
+<div id="app" class="app hidden">
+  <aside class="sidebar">
+    <div class="side-brand"><div class="brand-mark small">DE</div><div><b>Dos Electronics</b><small>Quotation Desk</small></div></div>
+    <nav><button class="nav active" data-page="create">＋ Create quotation</button><button class="nav" data-page="history">▤ Quotation history</button></nav>
+    <div class="side-bottom"><span id="signedUser"></span><button id="logoutBtn" class="ghost light">Sign out</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><p class="eyebrow">DOS ELECTRONICS / SALES</p><h1 id="pageTitle">Create quotation</h1></div><span class="live-pill">● Shared database</span></header>
+    <section id="createPage" class="page">
+      <div class="workspace">
+        <div class="editor">
+          <div class="panel">
+            <div class="panel-head"><div><h2>Customer details</h2><p>Select a customer from your existing customer register.</p></div><span class="step">01</span></div>
+            <label>Customer <span class="required">*</span></label><select id="customerSelect"><option value="">Loading customers…</option></select>
+            <div class="two-col"><div><label>Customer name</label><input id="customerName"></div><div><label>Phone</label><input id="customerPhone"></div></div>
+            <div class="two-col"><div><label>Email</label><input id="customerEmail"></div><div><label>GSTIN</label><input id="customerGstin"></div></div>
+            <label>Billing address</label><textarea id="customerAddress" rows="2"></textarea>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><div><h2>Quotation items</h2><p>Add products or services and quantities.</p></div><span class="step">02</span></div>
+            <div class="item-head"><span>DESCRIPTION</span><span>QTY</span><span>PRICE (₹)</span><span></span></div>
+            <div id="items"></div><button id="addItem" class="outline" type="button">＋ Add item</button>
+            <div class="two-col compact"><div><label>GST rate</label><select id="gstRate"><option>0</option><option>5</option><option>12</option><option selected>18</option><option>28</option></select></div><div><label>Discount (₹)</label><input id="discount" type="number" min="0" value="0"></div></div>
+            <label>Terms &amp; conditions</label><textarea id="terms" rows="3">Warranty : Based on manufacturer
+Reg no :  29ABPPC7860A1ZM
+Payment : 100% against delivery
+Delivery : Subject to availability</textarea>
+            <label>Notes (optional)</label><textarea id="notes" rows="2"></textarea>
+          </div>
+        </div>
+        <div class="preview-column"><div class="panel template-panel">
+          <div class="panel-head"><div><h2>Quotation design</h2><p>Choose one of 10 printable styles.</p></div><span class="step">03</span></div>
+          <select id="templateSelect">
+            <option value="classic">01 · Classic Corporate</option><option value="modern">02 · Modern Blue</option><option value="minimal">03 · Minimal White</option><option value="bold">04 · Bold Navy</option><option value="elegant">05 · Elegant Gold</option><option value="technical">06 · Technical Grid</option><option value="compact">07 · Compact Business</option><option value="fresh">08 · Fresh Green</option><option value="premium">09 · Premium Dark</option><option value="simple">10 · Simple Formal</option>
+          </select>
+          <p class="template-help">Choose one of the 10 built-in quotation designs.</p>
+          <p id="designModeStatus" class="template-help">Active: Built-in quotation design.</p>
+          <p id="customDesignStatus" class="custom-design-status">Select one of the 10 built-in quotation designs.</p>
+          <div class="totals"><div><span>Subtotal</span><b id="subtotal">₹0.00</b></div><div><span>Discount</span><b id="discountView">₹0.00</b></div><div><span>GST</span><b id="gstView">₹0.00</b></div><div class="grand"><span>Grand total</span><b id="grandTotal">₹0.00</b></div></div>
+          <button id="previewBtn" class="primary full" type="button">Preview quotation</button><button id="saveBtn" class="secondary full" type="button">Save quotation</button><p id="saveMessage" class="message"></p><p class="hint">Preview → Print / Save PDF → choose “Save as PDF”.</p>
+        </div></div>
+      </div>
+    </section>
+    <section id="historyPage" class="page hidden"><div class="panel">
+      <div class="history-toolbar"><div><h2>Quotation history</h2><p>Shared quotations saved by your team.</p></div><input id="historySearch" placeholder="Search quotation or customer…"></div>
+      <div class="table-wrap"><table><thead><tr><th>Quotation no.</th><th>Date</th><th>Customer</th><th>Amount</th><th>Actions</th></tr></thead><tbody id="historyRows"><tr><td colspan="5">Loading…</td></tr></tbody></table></div>
+    </div></section>
+  </main>
+</div>
+<div id="previewModal" class="modal hidden"><div class="modal-top"><b>Quotation preview</b><div><button id="printBtn" class="primary" type="button">Print / Save PDF</button><button id="closePreview" class="ghost" type="button">Close</button></div></div><div id="quotationPaper" class="paper classic"></div></div>
+<script src="./quotation.js"></script>
+</body></html>

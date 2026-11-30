@@ -1,0 +1,352 @@
+@media print {
+  #quotationPaper .paper-sub {
+    font-size: 13pt !important;
+    line-height: 1.5 !important;
+    font-weight: 500 !important;
+    color: #000000 !important;
+  }
+}
+/* =========================================
+   DOS ELECTRONICS - LARGE A4 PRINT LAYOUT
+   ========================================= */
+
+@media print {
+
+  @page {
+    size: A4 portrait;
+    margin: 5mm;
+  }
+
+  html,
+  body {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide everything except quotation */
+  body * {
+    visibility: hidden !important;
+  }
+
+  #previewModal,
+  #previewModal * {
+    visibility: visible !important;
+  }
+
+  #previewModal {
+    display: block !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+  }
+
+  /* Hide preview controls */
+  #previewModal .modal-top,
+  #previewModal button,
+  .no-print {
+    display: none !important;
+  }
+
+  /* A4 paper - use full available width */
+  #quotationPaper {
+    display: block !important;
+    position: relative !important;
+    width: 200mm !important;
+    max-width: 200mm !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 auto !important;
+    padding: 5mm 6mm !important;
+    box-sizing: border-box !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    border: none !important;
+    overflow: visible !important;
+    color: #111111 !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 12pt !important;
+    line-height: 1.35 !important;
+    break-after: auto !important;
+    page-break-after: auto !important;
+  }
+
+  /* Company name */
+  #quotationPaper .paper-brand {
+    font-size: 23pt !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    color: #000000 !important;
+    margin-bottom: 3mm !important;
+  }
+
+  /* Company address and GST */
+  #quotationPaper .paper-sub {
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+    color: #000000 !important;
+  }
+
+  /* Quotation heading */
+  #quotationPaper .paper-title {
+    font-size: 19pt !important;
+    font-weight: 800 !important;
+    color: #000000 !important;
+    margin: 4mm 0 !important;
+  }
+
+  /* Customer and quotation details */
+  #quotationPaper .paper-meta,
+  #quotationPaper .paper-customer,
+  #quotationPaper .paper-section,
+  #quotationPaper .paper-details {
+    font-size: 12pt !important;
+    line-height: 1.45 !important;
+    color: #111111 !important;
+  }
+
+  /* All normal text */
+  #quotationPaper p,
+  #quotationPaper span,
+  #quotationPaper div,
+  #quotationPaper label {
+    line-height: 1.4 !important;
+  }
+
+  /* Item table */
+  #quotationPaper table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    table-layout: auto !important;
+    margin-top: 4mm !important;
+    margin-bottom: 4mm !important;
+  }
+
+  #quotationPaper th {
+    font-size: 11.5pt !important;
+    font-weight: 800 !important;
+    padding: 3mm 2mm !important;
+    color: #000000 !important;
+    background: #eeeeee !important;
+    border: 1px solid #555555 !important;
+  }
+
+  #quotationPaper td {
+    font-size: 11.5pt !important;
+    padding: 3mm 2mm !important;
+    line-height: 1.35 !important;
+    color: #111111 !important;
+    border: 1px solid #777777 !important;
+    vertical-align: top !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  /* Totals */
+  #quotationPaper .paper-totals,
+  #quotationPaper .paper-total,
+  #quotationPaper .grand-total {
+    font-size: 13pt !important;
+    line-height: 1.5 !important;
+    font-weight: 700 !important;
+    color: #000000 !important;
+  }
+
+  /* Amount in words */
+  #quotationPaper .amount-words,
+  #quotationPaper .paper-words {
+    font-size: 11.5pt !important;
+    line-height: 1.5 !important;
+    font-weight: 600 !important;
+  }
+
+  /* Notes and terms */
+  #quotationPaper .paper-notes,
+  #quotationPaper .paper-terms,
+  #quotationPaper .terms,
+  #quotationPaper .notes {
+    font-size: 10.5pt !important;
+    line-height: 1.45 !important;
+    color: #111111 !important;
+    margin-top: 3mm !important;
+  }
+
+  /* Signature */
+  #quotationPaper img {
+    max-width: 100% !important;
+    object-fit: contain !important;
+  }
+
+  /* Avoid splitting individual table rows */
+  #quotationPaper tr {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Keep headings with their following content */
+  #quotationPaper h1,
+  #quotationPaper h2,
+  #quotationPaper h3 {
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  /* Force black text and white background */
+  #quotationPaper,
+  #quotationPaper * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  #quotationPaper .paper-head,
+  #quotationPaper .paper-head *,
+  #quotationPaper .paper-brand,
+  #quotationPaper .paper-sub,
+  #quotationPaper .paper-title {
+    color: #000000 !important;
+  }
+}
+
+
+*{box-sizing:border-box}
+:root{--navy:#172a43;--blue:#1769e8;--ink:#1e293b;--muted:#718096;--line:#e6ebf2;--bg:#f4f7fb;--white:#fff}
+body{margin:0;background:var(--bg);font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink)}
+.hidden{display:none!important}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(135deg,#edf3fc,#f8fafc)}
+.login-card{width:min(430px,100%);background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px;box-shadow:0 18px 55px #172a4314}
+.brand-mark{width:54px;height:54px;border-radius:15px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px;letter-spacing:1px}
+.brand-mark.small{width:40px;height:40px;border-radius:11px;font-size:15px;flex:none}
+.eyebrow{font-size:10px;letter-spacing:1.6px;font-weight:800;color:var(--blue);margin:18px 0 7px}
+h1,h2,h3,p{margin-top:0}h1{font-size:27px;margin-bottom:8px;color:var(--navy)}h2{font-size:17px;color:var(--navy);margin-bottom:5px}h3{font-size:14px;color:var(--navy);margin-bottom:7px}
+.muted,.panel-head p,.history-toolbar p{color:var(--muted);font-size:13px;line-height:1.5;margin-bottom:18px}
+label{display:block;font-size:12px;font-weight:700;color:#40516a;margin:14px 0 6px}
+input,select,textarea{width:100%;border:1px solid #dbe2ec;border-radius:8px;padding:11px 12px;background:#fff;color:var(--ink);outline:none;min-width:0}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1769e815}
+textarea{resize:vertical;line-height:1.5}
+.primary,.secondary,.outline,.ghost{border:0;border-radius:8px;padding:11px 15px;font-weight:750;font-size:13px}
+.primary{background:var(--blue);color:#fff}.primary:hover{background:#0f58c9}
+.secondary{background:#eaf1fc;color:#155ac0}.outline{background:#fff;border:1px solid #b9cce8;color:#155ac0}.ghost{background:#f1f4f8;color:#40516a}
+.full{width:100%;margin-top:12px}.light{background:#314762;color:#fff}
+.message{font-size:12px;color:#c0392b;min-height:16px;margin:9px 0 0}.required{color:#d33}
+.app{min-height:100vh;display:flex}.sidebar{width:245px;background:var(--navy);color:#fff;display:flex;flex-direction:column;padding:22px 16px;flex:none}
+.side-brand{display:flex;align-items:center;gap:11px;padding:2px 7px 28px}.side-brand b,.side-brand small{display:block}.side-brand b{font-size:14px}.side-brand small{font-size:11px;color:#aebdd0;margin-top:4px}
+.sidebar nav{display:grid;gap:7px}.nav{border:0;background:transparent;color:#cbd5e1;text-align:left;padding:12px;border-radius:8px;font-size:13px;font-weight:650}.nav.active,.nav:hover{background:#29415f;color:#fff}
+.side-bottom{margin-top:auto;display:grid;gap:12px;padding:14px 5px 0;font-size:12px;color:#cbd5e1}
+.main{min-width:0;flex:1;padding:25px 30px 45px}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.topbar .eyebrow{margin:0 0 6px}.topbar h1{margin:0;font-size:25px}
+.live-pill{font-size:11px;font-weight:700;color:#16704a;background:#e7f7ef;border-radius:30px;padding:8px 12px}
+.workspace{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,.8fr);gap:20px;align-items:start}.editor,.preview-column{display:grid;gap:18px;min-width:0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:21px;box-shadow:0 4px 18px #172a4306;min-width:0}
+.panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:17px}.panel-head p{margin:0;font-size:12px}.step{background:#edf3fc;color:var(--blue);font-weight:800;font-size:11px;padding:7px 9px;border-radius:7px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two-col.compact{max-width:440px}.item-head{display:grid;grid-template-columns:minmax(100px,1fr) 65px 115px 32px;gap:8px;color:#7b8798;font-size:9px;font-weight:800;letter-spacing:.5px;padding:0 2px 8px}
+.item-row{display:grid;grid-template-columns:minmax(100px,1fr) 65px 115px 32px;gap:8px;margin-bottom:8px;align-items:center}.item-row input{padding:9px 8px;font-size:12px}.remove-item{border:0;background:#fff0f0;color:#c0392b;border-radius:7px;height:36px;font-weight:800}
+.custom-design-box{border:1px dashed #b8c9df;border-radius:10px;padding:14px;margin:17px 0;background:#f9fbfe}.custom-design-box p,.template-help,.hint{font-size:11px;line-height:1.5;color:var(--muted)}
+.upload-design-btn{display:inline-block;background:#eaf1fc;color:#155ac0;border-radius:8px;padding:10px 13px;font-size:12px;font-weight:750;cursor:pointer;margin:4px 0}
+.custom-design-status{font-size:11px;color:#63748a;margin:8px 0}.custom-design-actions{display:flex;gap:7px;flex-wrap:wrap}.custom-design-actions button{font-size:11px;padding:8px 10px}
+.totals{border-top:1px solid var(--line);padding-top:12px;margin:16px 0}.totals>div{display:flex;justify-content:space-between;padding:7px 0;font-size:12px;color:#64748b}.totals b{color:#26364b}.totals .grand{border-top:1px solid var(--line);margin-top:5px;padding-top:12px;font-size:14px;font-weight:800;color:var(--navy)}.totals .grand b{font-size:17px;color:var(--blue)}
+.history-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:18px}.history-toolbar p{margin:0}.history-toolbar input{max-width:280px}
+.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);white-space:nowrap}th{background:#f7f9fc;color:#64748b;font-size:10px;letter-spacing:.5px}
+.action-btn{border:0;background:#eaf1fc;color:#155ac0;border-radius:6px;padding:6px 8px;margin-right:4px;font-size:11px;font-weight:700}.action-btn.delete{background:#fff0f0;color:#b42318}
+.modal{position:fixed;inset:0;z-index:5000;background:#e9edf3;overflow:auto;padding:0 20px 30px}.modal-top{position:sticky;top:0;z-index:5;background:#fff;margin:0 -20px 20px;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 12px #0001}.modal-top>div{display:flex;gap:8px}
+.paper{width:210mm;min-height:297mm;margin:0 auto;background:#fff;padding:17mm 16mm;box-shadow:0 4px 25px #172a4320;color:#243247;font-size:11px;position:relative}
+.paper-head{display:flex;justify-content:space-between;border-bottom:3px solid #1769e8;padding-bottom:14px;margin-bottom:20px}.paper-brand{font-size:22px;font-weight:900;color:#172a43}.paper-sub{font-size:10px;color:#64748b;margin-top:5px}.paper-title{text-align:right;color:#1769e8;font-size:22px;font-weight:900}
+.paper-meta{display:flex;justify-content:space-between;margin:18px 0}.paper-customer{margin:15px 0 22px;line-height:1.6}.paper table{font-size:10px;margin:12px 0}.paper th{background:#172a43;color:#fff}.paper td,.paper th{border:1px solid #d7dee8;padding:8px}.paper-total{width:48%;margin-left:auto}.paper-total div{display:flex;justify-content:space-between;padding:6px;border-bottom:1px solid #e3e8ef}.paper-total .grand{font-weight:900;font-size:14px;color:#1769e8}.paper-terms{margin-top:28px;line-height:1.6;white-space:pre-wrap}.paper-sign{margin:50px 0 0 auto;text-align:center;width:190px;border-top:1px solid #8895a7;padding-top:8px}
+.paper.modern .paper-head{border-color:#16a0d8}.paper.modern .paper-title{color:#16a0d8}
+.paper.minimal{font-family:Arial,sans-serif}.paper.minimal .paper-head{border-bottom:1px solid #bbb}.paper.minimal .paper-title{color:#333}
+.paper.bold .paper-head{background:#172a43;color:white;padding:16px}.paper.bold .paper-brand,.paper.bold .paper-sub{color:white}
+.paper.elegant .paper-head{border-color:#b38b42}.paper.elegant .paper-title{color:#9a742e}
+.paper.technical .paper-head{border-bottom:2px dashed #61758c}
+.paper.compact{padding:12mm}.paper.compact .paper-head{margin-bottom:12px}
+.paper.fresh .paper-head{border-color:#16865b}.paper.fresh .paper-title{color:#16865b}
+.paper.premium .paper-head{background:#202a38;color:white;padding:16px}.paper.premium .paper-brand,.paper.premium .paper-sub,.paper.premium .paper-title{color:white}
+.paper.simple .paper-head{border-color:#777}.paper.simple .paper-title{color:#333}
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff!important}.modal{position:static!important;overflow:visible!important;padding:0!important;background:#fff!important}
+  .modal-top,.sidebar,.topbar,.editor,.preview-column{display:none!important}
+  #previewModal{display:block!important}.paper{margin:0!important;box-shadow:none!important;page-break-after:avoid}
+  body *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media(max-width:950px){.sidebar{width:205px}.main{padding:20px}.workspace{grid-template-columns:1fr}.preview-column{grid-row:1}}
+@media(max-width:650px){.app{display:block}.sidebar{width:100%;padding:12px}.side-brand{padding-bottom:12px}.sidebar nav{grid-template-columns:1fr 1fr}.side-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.main{padding:16px}.topbar{align-items:flex-start;gap:10px}.live-pill{white-space:nowrap}.two-col{grid-template-columns:1fr}.item-head,.item-row{grid-template-columns:minmax(90px,1fr) 52px 88px 30px;gap:5px}.panel{padding:15px}.history-toolbar{align-items:stretch;flex-direction:column}.history-toolbar input{max-width:none}.modal{padding:0 8px 20px}.paper{transform-origin:top left;width:210mm;margin-left:0}}
+
+/* Custom template library controls */
+.template-library-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+.template-library-actions button{font-size:12px}
+.custom-design-status{font-size:11px;color:#718096;margin:5px 0 12px}
+
+/* Final quotation update: black company/header text and compact A4 print */
+.paper .paper-head{background:#fff!important;color:#000!important;border-color:#000!important;padding:0 0 7px!important;margin:0 0 9px!important}
+.paper .paper-head *{color:#000!important}
+.paper .paper-brand,.paper .paper-sub,.paper .paper-title{color:#000!important}
+.paper .paper-company{display:flex;align-items:center;gap:10px;min-width:0}
+.paper .paper-logo{width:48px;height:42px;object-fit:contain}
+.paper .paper-brand{font-size:18px;font-weight:900}
+.paper .paper-sub{font-size:8px;line-height:1.35;margin-top:2px}
+.paper .paper-title{font-size:19px;font-weight:900}
+.paper{width:210mm;min-height:0;height:auto;padding:8mm 10mm;font-size:9px;box-sizing:border-box}
+.paper-meta{margin:8px 0;font-size:9px}
+.paper-customer{margin:8px 0 10px;line-height:1.35}
+.paper table{margin:7px 0;font-size:8.5px}
+.paper td,.paper th{padding:5px 6px}
+.paper-total{width:46%;font-size:9px}
+.paper-total div{padding:3px 5px}
+.paper-total .grand{font-size:12px}
+.paper-words{margin-top:7px;font-size:9px;line-height:1.35}
+.paper-terms{margin-top:9px;line-height:1.35;font-size:8.5px}
+.paper-sign{margin-top:12px;width:150px;font-size:9px}
+.paper-signature{max-width:100px;max-height:40px;object-fit:contain}
+.paper-sign span{display:inline-block;border-top:1px solid #000;padding-top:4px;width:150px}
+@media print{
+  @page{size:A4 portrait;margin:6mm}
+  html,body{width:198mm!important;margin:0!important;padding:0!important;background:#fff!important}
+  #previewModal{position:static!important;display:block!important;inset:auto!important;padding:0!important;margin:0!important;overflow:visible!important;background:#fff!important}
+  #quotationPaper{width:198mm!important;min-height:0!important;height:auto!important;max-height:none!important;margin:0!important;padding:4mm 5mm!important;box-shadow:none!important;overflow:visible!important;page-break-after:avoid!important}
+  .paper .paper-head,.paper .paper-head *,.paper .paper-brand,.paper .paper-sub,.paper .paper-title{color:#000!important;background:#fff!important}
+  .modal-top{display:none!important}
+}
+
+/* PRINT FIX: print only the quotation, not the hidden app/login page */
+@media print {
+  @page { size: A4 portrait; margin: 6mm; }
+  html, body { width: 100% !important; min-height: 0 !important; height: auto !important; margin: 0 !important; padding: 0 !important; background: #fff !important; }
+  body * { visibility: hidden !important; }
+  #previewModal, #previewModal * { visibility: visible !important; }
+  #previewModal { display: block !important; position: absolute !important; left: 0 !important; top: 0 !important; width: 100% !important; height: auto !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: visible !important; background: #fff !important; }
+  #previewModal .modal-top { display: none !important; }
+  #quotationPaper { display: block !important; width: 198mm !important; min-height: 0 !important; height: auto !important; max-height: none !important; margin: 0 !important; padding: 4mm 5mm !important; box-sizing: border-box !important; box-shadow: none !important; overflow: visible !important; break-after: avoid-page !important; page-break-after: avoid !important; }
+  #quotationPaper, #quotationPaper * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  #quotationPaper .paper-head, #quotationPaper .paper-head *, #quotationPaper .paper-brand, #quotationPaper .paper-sub, #quotationPaper .paper-title { color: #000 !important; background: #fff !important; }
+}
+
+/* PRINT READABILITY: larger, cleaner text with balanced spacing */
+@media print {
+  #quotationPaper { padding: 5mm 6mm !important; }
+  #quotationPaper .paper-brand { font-size: 21px !important; line-height: 1.2 !important; }
+  #quotationPaper .paper-sub { font-size: 10px !important; line-height: 1.45 !important; }
+  #quotationPaper .paper-title { font-size: 21px !important; line-height: 1.2 !important; }
+  #quotationPaper .paper-meta { font-size: 10.5px !important; line-height: 1.45 !important; margin: 10px 0 !important; }
+  #quotationPaper .paper-customer { font-size: 11px !important; line-height: 1.5 !important; margin: 10px 0 13px !important; }
+  #quotationPaper table { font-size: 10.5px !important; line-height: 1.4 !important; margin: 9px 0 !important; }
+  #quotationPaper th, #quotationPaper td { padding: 7px 7px !important; }
+  #quotationPaper .paper-total { font-size: 10.5px !important; line-height: 1.45 !important; width: 49% !important; }
+  #quotationPaper .paper-total div { padding: 5px 6px !important; }
+  #quotationPaper .paper-total .grand { font-size: 14px !important; }
+  #quotationPaper .paper-words { font-size: 10.5px !important; line-height: 1.45 !important; margin-top: 9px !important; }
+  #quotationPaper .paper-terms { font-size: 10px !important; line-height: 1.5 !important; margin-top: 12px !important; }
+  #quotationPaper .paper-sign { font-size: 10px !important; margin-top: 18px !important; }
+  #quotationPaper .paper-signature { max-width: 110px !important; max-height: 45px !important; }
+}
